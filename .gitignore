@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Runtime outputs and local backups
+calibration.json
+aqu.csv.bak
+aqu.csv.recalc.bak
+
+# MOT is maintained as its own repository under MOT/.git.
+MOT/
